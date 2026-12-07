@@ -100,19 +100,20 @@
 </table>
 
 <!-- ========================================== -->
-<!-- GITHUB STATS                               -->
+<!-- GITHUB STATS & SNAKE                       -->
 <!-- ========================================== -->
 <h2 align="center" style="color: #ffffff;">⚡ GitHub Activity</h2>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nirbhayxd&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nirbhayxd&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=nirbhayxd&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak" width="48%" />
 </div>
 
 <br/>
 
+<!-- The Snake Animation -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nirbhayxd&bg_color=0d1117&color=00FF41&line=00FF41&point=ffffff&hide_border=true" alt="Contribution Graph" width="100%"/>
+  <img src="https://raw.githubusercontent.com/nirbhayxd/nirbhayxd/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake" width="100%" />
 </div>
 
 <br/>
@@ -120,7 +121,6 @@
 <div align="center">
   <img src="./assets/divider.svg" alt="Divider" width="100%" />
 </div>
-
 <!-- ========================================== -->
 <!-- FOOTER                                     -->
 <!-- ========================================== -->
