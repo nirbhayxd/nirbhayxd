@@ -1,26 +1,25 @@
-name: Generate snake
+name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # every day
-  workflow_dispatch:
-
-permissions:
-  contents: write
+    - cron: "0 0 * * *" # Runs every day at midnight UTC
+  workflow_dispatch: # Allows you to run it manually
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    permissions:
+      contents: write # This is critical for pushing to the output branch
     steps:
-      - name: Build the contribution snake from my real graph
+      - name: Generate snake SVG
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-      - name: Publish to the output branch
+
+      - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
