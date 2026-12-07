@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="100%">
+  <defs>
+    <style>
+      .bg-card { fill: #0d1117; stroke: #30363d; stroke-width: 2; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+      .box-active { fill: #161b22; stroke: #3fb950; stroke-width: 1.5; }
+      .box-red { fill: #161b22; stroke: #ff0033; stroke-width: 1.5; }
+      .text-title { font-family: monospace; font-size: 13px; fill: #8b949e; letter-spacing: 1px; }
+      .text-main { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: bold; fill: #c9d1d9; font-size: 14px; text-anchor: middle; }
+      .text-sub { font-family: monospace; fill: #8b949e; font-size: 11px; text-anchor: middle; }
+      .text-worker { font-family: monospace; fill: #3fb950; font-size: 12px; }
+      .text-footer { font-family: monospace; fill: #8b949e; font-size: 12px; }
+      .line { stroke: #30363d; stroke-width: 2; fill: none; }
+      .line-active { stroke: #3fb950; stroke-width: 2; fill: none; stroke-dasharray: 5,5; }
+      .line-red { stroke: #ff0033; stroke-width: 2; fill: none; }
+    </style>
+    <!-- Arrowhead Markers -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#30363d" />
+    </marker>
+    <marker id="arrow-active" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3fb950" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ff0033" />
+    </marker>
+  </defs>
+
+  <!-- Main Card Container -->
+  <rect x="10" y="10" width="840" height="360" rx="10" class="bg-card"/>
+  
+  <!-- Header Title -->
+  <text x="30" y="35" class="text-title">HOW A BUG BOUNTY HUNT WORKS - THE PIPELINE I RUN</text>
+
+  <!-- ================= LEFT SIDE ================= -->
+  <!-- Target Box -->
+  <rect x="40" y="140" width="100" height="60" rx="8" class="box"/>
+  <text x="90" y="165" class="text-main">TARGET</text>
+  <text x="90" y="185" class="text-sub">scope · domains</text>
+
+  <!-- ================= CENTER (WORKER BOX) ================= -->
+  <!-- Dashed Worker Container -->
+  <rect x="180" y="70" width="480" height="260" rx="8" fill="none" stroke="#3fb950" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="195" y="90" class="text-worker">BUG BOUNTY WORKER · Python asyncio · Custom Tools</text>
+
+  <!-- Row 1: Main Flow -->
+  <!-- Recon -->
+  <rect x="200" y="110" width="90" height="60" rx="8" class="box"/>
+  <text x="245" y="135" class="text-main">RECON</text>
+  <text x="245" y="155" class="text-sub">subdomains</text>
+
+  <!-- Vuln Scan -->
+  <rect x="320" y="110" width="90" height="60" rx="8" class="box"/>
+  <text x="365" y="135" class="text-main">VULN SCAN</text>
+  <text x="365" y="155" class="text-sub">nuclei · burp</text>
+
+  <!-- Exploit (Active) -->
+  <rect x="440" y="110" width="90" height="60" rx="8" class="box-active"/>
+  <text x="485" y="135" class="text-main" fill="#3fb950">EXPLOIT</text>
+  <text x="485" y="155" class="text-sub" fill="#3fb950">PoC · payload</text>
+
+  <!-- Report -->
+  <rect x="560" y="110" width="90" height="60" rx="8" class="box"/>
+  <text x="605" y="135" class="text-main">REPORT</text>
+  <text x="605" y="155" class="text-sub">triage</text>
+
+  <!-- Row 2: Logic Modules -->
+  <!-- Guards -->
+  <rect x="200" y="220" width="210" height="60" rx="8" class="box-active"/>
+  <text x="305" y="245" class="text-main" fill="#3fb950">GUARDS</text>
+  <text x="305" y="265" class="text-sub" fill="#3fb950">WAF bypass · rate limit</text>
+
+  <!-- Exploit Logic -->
+  <rect x="440" y="220" width="210" height="60" rx="8" class="box-red"/>
+  <text x="545" y="245" class="text-main" fill="#ff0033">EXPLOIT LOGIC</text>
+  <text x="545" y="265" class="text-sub" fill="#ff0033">privesc · lateral movement</text>
+
+  <!-- ================= RIGHT SIDE ================= -->
+  <!-- Output Box -->
+  <rect x="710" y="140" width="100" height="60" rx="8" class="box"/>
+  <text x="760" y="165" class="text-main">OUTPUT</text>
+  <text x="760" y="185" class="text-sub">bounty · LOR</text>
+
+  <!-- ================= BOTTOM SECTION ================= -->
+  <!-- Automation -->
+  <rect x="40" y="290" width="350" height="60" rx="8" class="box"/>
+  <text x="215" y="315" class="text-main">AUTOMATION</text>
+  <text x="215" y="335" class="text-sub">GitHub Actions · Bash scripts</text>
+
+  <!-- Scale -->
+  <rect x="410" y="290" width="400" height="60" rx="8" class="box-active"/>
+  <text x="610" y="315" class="text-main" fill="#3fb950">SCALE</text>
+  <text x="610" y="335" class="text-sub" fill="#3fb950">100+ targets · mass scanning</text>
+
+  <!-- ================= CONNECTING LINES ================= -->
+  
+  <!-- Target to Recon -->
+  <line x1="140" y1="170" x2="190" y2="140" class="line" marker-end="url(#arrow)"/>
+  
+  <!-- Recon to Vuln Scan -->
+  <line x1="290" y1="140" x2="310" y2="140" class="line" marker-end="url(#arrow)"/>
+  
+  <!-- Vuln Scan to Exploit -->
+  <line x1="410" y1="140" x2="430" y2="140" class="line" marker-end="url(#arrow)"/>
+  
+  <!-- Exploit to Report -->
+  <line x1="530" y1="140" x2="550" y2="140" class="line" marker-end="url(#arrow)"/>
+  
+  <!-- Report to Output -->
+  <line x1="650" y1="140" x2="700" y2="170" class="line" marker-end="url(#arrow)"/>
+
+  <!-- Exploit down to Exploit Logic -->
+  <line x1="485" y1="170" x2="485" y2="210" class="line-red" marker-end="url(#arrow-red)"/>
+
+  <!-- Guards to Exploit Logic (Dashed bypass) -->
+  <line x1="410" y1="250" x2="430" y2="250" class="line-active" marker-end="url(#arrow-active)"/>
+
+  <!-- Dashed line from Report back to Exploit Logic (Feedback loop) -->
+  <path d="M 605 170 L 605 190 L 545 190 L 545 210" fill="none" stroke="#30363d" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arrow)"/>
+
+  <!-- Footer Text -->
+  <text x="30" y="370" class="text-footer">red = where systems break · green = where I fix / exploit it</text>
+</svg>
