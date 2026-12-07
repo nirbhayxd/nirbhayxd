@@ -135,6 +135,10 @@
 <h2 align="center" style="color: #ffffff;">Recently Pushed</h2>
 
 <!-- RECENTLY_PUSHED_START -->
+### 🚀 Recently Pushed
+
+- **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — No description provided.
+
 <!-- RECENTLY_PUSHED_END -->
 
 <br/>
