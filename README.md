@@ -111,8 +111,8 @@
 <h2 align="center" style="color: #ffffff;">⚡ GitHub Activity</h2>
 
 <div align="center">
-  <!-- GitHub Stats Cards -->
-  <img src="https://github-readme-stats.vercel.app/api?username=nirbhayxd&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
+  <!-- Fixed GitHub Stats URL using a more stable server -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nirbhayxd&theme=chartreuse_dark" alt="GitHub Stats" width="48%" />
   <img src="https://streak-stats.demolab.com/?user=nirbhayxd&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" alt="GitHub Streak" width="48%" />
 </div>
 
