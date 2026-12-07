@@ -36,14 +36,58 @@
 </div>
 
 <!-- ========================================== -->
-<!-- NASA ACHIEVEMENT                           -->
+<!-- PIPELINES (Using your SVGs)                -->
+<!-- ========================================== -->
+<h2 align="center" style="color: #ffffff;">🐛 How I Hunt Bugs</h2>
+
+<div align="center">
+  <img src="./assets/pipeline-art.svg" alt="Pentesting Pipeline Timeline" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/pipeline.svg" alt="Bug Bounty Pipeline" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
+
+<!-- ========================================== -->
+<!-- LANGUAGES & SKILLS (NEW SECTION)           -->
+<!-- ========================================== -->
+<h2 align="center" style="color: #ffffff;">🛠️ Languages & Tech Stack</h2>
+
+<div align="center">
+  <p style="color: #8b949e; font-family: monospace;">// Languages I know</p>
+  <img src="https://skillicons.dev/icons?i=python,c,rust,js,html,bash,linux" alt="Languages" />
+  
+  <br/><br/>
+  
+  <p style="color: #8b949e; font-family: monospace;">// Currently learning</p>
+  <img src="https://img.shields.io/badge/Binary_Exploitation-FF0033?style=for-the-badge&logo=linux&logoColor=white" alt="Binary Exploitation" />
+  <img src="https://img.shields.io/badge/Assembly-00599C?style=for-the-badge&logo=assembly&logoColor=white" alt="Assembly" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="Divider" width="100%" />
+</div>
+
+<!-- ========================================== -->
+<!-- NASA ACHIEVEMENT (Image size increased)    -->
 <!-- ========================================== -->
 <table align="center" width="100%" style="border: 1px solid #30363d; border-radius: 10px; background-color: #161b22;">
   <tr>
-    <td width="30%" align="center" style="padding: 20px;">
-      <img src="./assets/Nasa-Recognition.jpg" alt="NASA Recognition" width="150" style="border-radius: 10px;" />
+    <td width="35%" align="center" style="padding: 20px;">
+      <!-- Increased width to 250px -->
+      <img src="./assets/Nasa-Recognition.jpg" alt="NASA Recognition" width="250" style="border-radius: 10px; box-shadow: 0 0 15px rgba(0,255,65,0.2);" />
     </td>
-    <td width="70%" style="padding: 20px; border-left: 1px solid #30363d;">
+    <td width="65%" style="padding: 20px; border-left: 1px solid #30363d;">
       <h3 style="color: #ffffff; margin-top: 0;">🏆 NASA Letter of Recognition</h3>
       <p style="color: #c9d1d9; font-size: 15px; line-height: 1.5;">
         Recognized by NASA for finding a <b>Critical Vulnerability</b> in their AI systems leading to <b>Prompt Injection</b>. 
@@ -54,27 +98,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
-
-<!-- ========================================== -->
-<!-- PIPELINES (Using your SVGs)                -->
-<!-- ========================================== -->
-<h2 align="center" style="color: #ffffff;">🐛 How I Hunt Bugs</h2>
-
-<div align="center">
-  <img src="./assets/pipeline.svg" alt="Bug Bounty Pipeline" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/pipeline-art.svg" alt="Pentesting Pipeline Timeline" width="100%" />
-</div>
 
 <br/>
 
