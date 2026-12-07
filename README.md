@@ -13,7 +13,7 @@
 <div align="center">
   <a href="https://hackerone.com/nirbhayxd"><img src="https://img.shields.io/badge/HackerOne-nirbhayxd-FF0033?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne"></a>
   <a href="https://bugcrowd.com/nirbhayrodpalkar"><img src="https://img.shields.io/badge/Bugcrowd-nirbhayrodpalkar-F36D22?style=for-the-badge&logo=bugcrowd&logoColor=white" alt="Bugcrowd"></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
+  <a href="mailto:rodpalkarnirbhay@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"></a>
 </div>
 
 <br/>
