@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 250" width="100%" style="background-color: #0d1117; border-radius: 10px;">
+  <defs>
+    <style>
+      .title { font-family: monospace; font-size: 14px; fill: #8b949e; letter-spacing: 2px; }
+      .node-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: bold; fill: #c9d1d9; font-size: 14px; text-anchor: middle; }
+      .sub-text { font-family: monospace; font-size: 11px; fill: #8b949e; text-anchor: middle; }
+      .status-text { font-family: monospace; font-size: 11px; fill: #8b949e; }
+      .footer { font-family: monospace; font-size: 12px; fill: #8b949e; }
+      
+      /* Animations */
+      @keyframes dash {
+        to { stroke-dashoffset: -20; }
+      }
+      @keyframes pulse {
+        0% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(1.2); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes glow-green {
+        0% { filter: drop-shadow(0 0 2px #238636); }
+        50% { filter: drop-shadow(0 0 8px #238636); }
+        100% { filter: drop-shadow(0 0 2px #238636); }
+      }
+      @keyframes glow-red {
+        0% { filter: drop-shadow(0 0 2px #FF0033); }
+        50% { filter: drop-shadow(0 0 8px #FF0033); }
+        100% { filter: drop-shadow(0 0 2px #FF0033); }
+      }
+
+      .line-active {
+        stroke: #238636;
+        stroke-width: 2;
+        stroke-dasharray: 6 4;
+        animation: dash 1s linear infinite;
+      }
+      .line-planned {
+        stroke: #30363d;
+        stroke-width: 2;
+        stroke-dasharray: 4 4;
+      }
+      
+      .dot-pulse { animation: pulse 1.5s ease-in-out infinite; }
+      .box-active { animation: glow-green 2s ease-in-out infinite; }
+      .box-attack { animation: glow-red 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Title -->
+  <text x="20" y="30" class="title">THE PENTESTING PIPELINE</text>
+
+  <!-- Connecting Lines -->
+  <line x1="170" y1="100" x2="230" y2="100" class="line-active" />
+  <line x1="350" y1="100" x2="410" y2="100" class="line-active" />
+  <line x1="530" y1="100" x2="590" y2="100" class="line-planned" />
+  <line x1="710" y1="100" x2="770" y2="100" class="line-planned" />
+
+  <!-- Node 1: RECON -->
+  <g transform="translate(50, 80)">
+    <rect width="120" height="40" rx="8" fill="#161b22" stroke="#238636" stroke-width="2" class="box-active" />
+    <text x="60" y="25" class="node-text">RECON</text>
+    <text x="60" y="60" class="sub-text">Subdomains, OSINT</text>
+    <circle cx="45" cy="80" r="4" fill="#3fb950" class="dot-pulse" />
+    <text x="55" y="84" class="status-text">active</text>
+  </g>
+
+  <!-- Node 2: SCANNING -->
+  <g transform="translate(230, 80)">
+    <rect width="120" height="40" rx="8" fill="#161b22" stroke="#238636" stroke-width="2" class="box-active" />
+    <text x="60" y="25" class="node-text">SCANNING</text>
+    <text x="60" y="60" class="sub-text">Vuln Analysis</text>
+    <circle cx="45" cy="80" r="4" fill="#3fb950" class="dot-pulse" />
+    <text x="55" y="84" class="status-text">active</text>
+  </g>
+
+  <!-- Node 3: EXPLOITATION -->
+  <g transform="translate(410, 80)">
+    <rect width="120" height="40" rx="8" fill="#161b22" stroke="#FF0033" stroke-width="2" class="box-attack" />
+    <text x="60" y="25" class="node-text">EXPLOIT</text>
+    <text x="60" y="60" class="sub-text">PoC Generation</text>
+    <circle cx="45" cy="80" r="4" fill="#FF0033" class="dot-pulse" />
+    <text x="55" y="84" class="status-text" style="fill:#FF0033;">testing</text>
+  </g>
+
+  <!-- Node 4: POST-EXPLOITATION -->
+  <g transform="translate(590, 80)">
+    <rect width="120" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2" />
+    <text x="60" y="25" class="node-text">PRIVESC</text>
+    <text x="60" y="60" class="sub-text">PrivEsc, Lateral</text>
+    <circle cx="45" cy="80" r="4" fill="#8b949e" />
+    <text x="55" y="84" class="status-text">planned</text>
+  </g>
+
+  <!-- Node 5: REPORTING -->
+  <g transform="translate(770, 80)">
+    <rect width="120" height="40" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2" />
+    <text x="60" y="25" class="node-text">REPORT</text>
+    <text x="60" y="60" class="sub-text">Disclosures</text>
+    <circle cx="45" cy="80" r="4" fill="#8b949e" />
+    <text x="55" y="84" class="status-text">planned</text>
+  </g>
+
+  <!-- Footer Text -->
+  <text x="20" y="220" class="footer">each stage = where systems break · each bug = my reward</text>
+</svg>
