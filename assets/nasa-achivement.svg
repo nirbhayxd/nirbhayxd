@@ -2,11 +2,9 @@
   <defs>
     <style>
       .bg-card { fill: #0d1117; stroke: #30363d; stroke-width: 2; }
-      .bg-inner { fill: #161b22; stroke: #30363d; stroke-width: 1; }
       .text-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: bold; fill: #c9d1d9; font-size: 26px; }
       .text-sub { font-family: monospace; fill: #8b949e; font-size: 13px; }
-      .text-bullet { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; font-size: 15px; font-weight: bold; }
-      .text-sub-bullet { font-family: monospace; fill: #8b949e; font-size: 13px; }
+      .text-vuln { font-family: monospace; font-size: 15px; }
     </style>
   </defs>
 
@@ -16,11 +14,27 @@
   <!-- Left Gold Accent Bar -->
   <path d="M 12 20 Q 12 10 22 10 L 22 210 Q 12 210 12 200 Z" fill="#e3b341"/>
 
-  <!-- Left Side: Real NASA Logo & Title -->
+  <!-- Left Side: Inline NASA Logo & Title -->
   <g transform="translate(40, 110)">
     
-    <!-- Official NASA Logo from Wikimedia -->
-    <image href="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" x="0" y="-45" width="90" height="90" />
+    <!-- Perfectly drawn inline NASA Logo -->
+    <g transform="translate(45, 0)">
+      <circle cx="0" cy="0" r="45" fill="#0b3d91"/>
+      <!-- Red Swoosh -->
+      <path d="M -45 20 C -20 -10 20 10 45 -25 L 35 -25 C 10 -5 -20 -20 -40 15 Z" fill="#fc3d21"/>
+      <!-- White Orbit -->
+      <ellipse cx="0" cy="0" rx="58" ry="18" stroke="#ffffff" stroke-width="2" fill="none" transform="rotate(-25)"/>
+      <!-- NASA Text -->
+      <text x="0" y="8" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="1">NASA</text>
+      <!-- Stars -->
+      <circle cx="-15" cy="-25" r="1.5" fill="#ffffff"/>
+      <circle cx="20" cy="-30" r="1" fill="#ffffff"/>
+      <circle cx="35" cy="5" r="1.5" fill="#ffffff"/>
+      <circle cx="-40" cy="5" r="1" fill="#ffffff"/>
+      <circle cx="0" cy="35" r="1.5" fill="#ffffff"/>
+      <circle cx="-25" cy="20" r="1" fill="#ffffff"/>
+      <circle cx="25" cy="25" r="1" fill="#ffffff"/>
+    </g>
     
     <!-- Large Gold Star -->
     <text x="105" y="15" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#e3b341">★</text>
@@ -33,16 +47,16 @@
     <text x="155" y="42" class="text-sub">vulnerability disclosure &amp; security research</text>
   </g>
 
-  <!-- Right Side: Critical Vulnerability Box -->
-  <g transform="translate(490, 60)">
-    <rect width="340" height="80" rx="8" class="bg-inner"/>
-    
-    <!-- Critical Red Dot -->
-    <circle cx="20" cy="40" r="6" fill="#ff0033"/>
-    <circle cx="20" cy="40" r="6" fill="#ff0033" opacity="0.5" filter="blur(2px)"/>
-    
-    <!-- Text -->
-    <text x="40" y="35" class="text-bullet">Found Critical Vulnerability</text>
-    <text x="40" y="55" class="text-sub-bullet">NASA AI &#8594; Prompt Injection</text>
+  <!-- Right Side: Plain Text Only (No Box) -->
+  <g transform="translate(490, 90)">
+    <text x="0" y="0" class="text-vuln" fill="#ff0033" font-weight="bold">
+      Found a critical vulnerability
+    </text>
+    <text x="0" y="25" class="text-vuln" fill="#c9d1d9">
+      on NASA AI leading to
+    </text>
+    <text x="0" y="50" class="text-vuln" fill="#3fb950" font-weight="bold">
+      prompt injection.
+    </text>
   </g>
 </svg>
