@@ -79,13 +79,13 @@
 </div>
 
 <!-- ========================================== -->
-<!-- NASA ACHIEVEMENT (Image size increased)    -->
+<!-- NASA ACHIEVEMENT                           -->
 <!-- ========================================== -->
 <table align="center" width="100%" style="border: 1px solid #30363d; border-radius: 10px; background-color: #161b22;">
   <tr>
     <td width="35%" align="center" style="padding: 20px;">
-      <!-- Increased width to 250px -->
-      <img src="./assets/Nasa-Recognition.jpg" alt="NASA Recognition" width="250" style="border-radius: 10px; box-shadow: 0 0 15px rgba(0,255,65,0.2);" />
+      <!-- FIXED PATH: Matches your exact file name -->
+      <img src="./assets/NASA%20Recognition.png" alt="NASA Recognition" width="250" style="border-radius: 10px; box-shadow: 0 0 15px rgba(0,255,65,0.2);" />
     </td>
     <td width="65%" style="padding: 20px; border-left: 1px solid #30363d;">
       <h3 style="color: #ffffff; margin-top: 0;">🏆 NASA Letter of Recognition</h3>
@@ -98,12 +98,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="Divider" width="100%" />
-</div>
 
 <!-- ========================================== -->
 <!-- GITHUB STATS                               -->
