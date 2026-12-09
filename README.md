@@ -135,7 +135,7 @@
 <h2 align="center" style="color: #ffffff;">Recently Pushed</h2>
 
 <!-- RECENTLY_PUSHED_START -->
-###  Recently Pushed
+### 🚀 Recently Pushed
 
 - **[TurtleDB](https://github.com/nirbhayxd/TurtleDB)** — A Database manager with UI based and simple command function
 - **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — No description provided.
