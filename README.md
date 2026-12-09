@@ -88,7 +88,7 @@
       <img src="./assets/NASA%20Recognition.png" alt="NASA Recognition" width="250" style="border-radius: 10px; box-shadow: 0 0 15px rgba(0,255,65,0.2);" />
     </td>
     <td width="65%" style="padding: 20px; border-left: 1px solid #30363d;">
-      <h3 style="color: #ffffff; margin-top: 0;">🏆 NASA Letter of Recognition</h3>
+      <h3 style="color: #ffffff; margin-top: 0;"> NASA Letter of Recognition</h3>
       <p style="color: #c9d1d9; font-size: 15px; line-height: 1.5;">
         Recognized by NASA for finding a <b>Critical Vulnerability</b> in their AI systems leading to <b>Prompt Injection</b>. 
       </p>
@@ -135,7 +135,7 @@
 <h2 align="center" style="color: #ffffff;">Recently Pushed</h2>
 
 <!-- RECENTLY_PUSHED_START -->
-### 🚀 Recently Pushed
+###  Recently Pushed
 
 - **[TurtleDB](https://github.com/nirbhayxd/TurtleDB)** — A Database manager with UI based and simple command function
 - **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — No description provided.
