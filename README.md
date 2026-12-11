@@ -138,7 +138,7 @@
 ### 🚀 Recently Pushed
 
 - **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — Myself
-- **[TurtleDB](https://github.com/nirbhayxd/TurtleDB)** — A Database manager with UI based and simple command function
+- **[VerbaDB](https://github.com/nirbhayxd/VerbaDB)** — A Database manager with UI based and simple command function
 
 <!-- RECENTLY_PUSHED_END -->
 
