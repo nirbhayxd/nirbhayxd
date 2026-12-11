@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # Fetches all history for reliable rebasing
+          fetch-depth: 0 # Required for reliable rebasing
 
       - uses: actions/setup-python@v5
         with:
@@ -36,9 +36,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
-          # Pull the latest changes from the remote to avoid non-fast-forward errors
+          # 1. Stage the changes made by the Python script
+          git add README.md
+          
+          # 2. Commit locally (only if there are actual changes)
+          git diff --cached --quiet || git commit -m "chore: refresh recently pushed repos"
+          
+          # 3. Pull the latest remote changes and rebase our commit on top
           git pull --rebase origin main
           
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: refresh recently pushed repos"
+          # 4. Push to GitHub
           git push
