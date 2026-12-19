@@ -137,8 +137,8 @@
 <!-- RECENTLY_PUSHED_START -->
 ### 🚀 Recently Pushed
 
-- **[VerbaDB](https://github.com/nirbhayxd/VerbaDB)** — A Database manager with UI based and simple command function
 - **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — Myself
+- **[VerbaDB](https://github.com/nirbhayxd/VerbaDB)** — A Database manager with UI based and simple command function
 
 <!-- RECENTLY_PUSHED_END -->
 
