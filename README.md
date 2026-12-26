@@ -62,12 +62,12 @@
 <h2 align="center" style="color: #ffffff;">Languages & Tech Stack</h2>
 
 <div align="center">
-  <p style="color: #8b949e; font-family: monospace;">// Languages I know</p>
+  <p style="color: #8b949e; font-family: monospace;"> Languages I know</p>
   <img src="https://skillicons.dev/icons?i=python,c,rust,js,html,bash,linux" alt="Languages" />
   
   <br/><br/>
   
-  <p style="color: #8b949e; font-family: monospace;">// Currently learning</p>
+  <p style="color: #8b949e; font-family: monospace;"> Currently learning</p>
   <img src="https://img.shields.io/badge/Binary_Exploitation-FF0033?style=for-the-badge&logo=linux&logoColor=white" alt="Binary Exploitation" />
   <img src="https://img.shields.io/badge/Assembly-00599C?style=for-the-badge&logo=assembly&logoColor=white" alt="Assembly" />
 </div>
@@ -135,7 +135,7 @@
 <h2 align="center" style="color: #ffffff;">Recently Pushed</h2>
 
 <!-- RECENTLY_PUSHED_START -->
-### 🚀 Recently Pushed
+###  Recently Pushed
 
 - **[nirbhayxd](https://github.com/nirbhayxd/nirbhayxd)** — Myself
 - **[VerbaDB](https://github.com/nirbhayxd/VerbaDB)** — A Database manager with UI based and simple command function
