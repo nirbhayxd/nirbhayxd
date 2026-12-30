@@ -26,7 +26,7 @@
 <circle class="dot" cx="76" cy="59" r="5" fill="#3fb950"/>
 <text x="90" y="64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#3fb950" letter-spacing="1.5">LIVE IN PROD</text>
 <text x="54" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Nirbhay Rodpalkar</text>
-<text x="58" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#c9d1d9">Security Researcher <tspan fill="#3fb950">·</tspan> Bug Bounty Hunter <tspan fill="#3fb950">·</tspan> Pentester</text>
+<text x="58" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#c9d1d9">Security Researcher <tspan fill="#3fb950">·</tspan> Bug Bounty Hunter <tspan fill="#3fb950">·</tspan> Reverse Engineer <tspan fill="#3fb950">·</tspan> Pentester</text>
 <text x="1144" y="64" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#8b949e">RECON <tspan fill="#3fb950">→</tspan> SCAN <tspan fill="#3fb950">→</tspan> EXPLOIT <tspan fill="#3fb950">→</tspan> REPORT</text>
 </g>
 </svg>
