@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/self.svg" alt="Nirbhay Rodpalkar - Security Researcher" width="100%" />
+  <img src="./assets/self.svg" alt="Nirbhay Rodpalkar - Security Researcher | Reverse Engineer" width="100%" />
 </div>
 
 <br/>
